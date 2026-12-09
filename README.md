@@ -26,6 +26,7 @@ module fun ( input wire A, input wire B, output wire F ); assign F = (~A) | B ; 
 
 
 ## TestBench Program
+```
 module tb; reg A, B; wire F; // Instantiate the design under test (DUT) fun uut ( .A(A), .B(B), .F(F) );
 initial begin
     // ---- VCD dump setup ----
@@ -43,8 +44,7 @@ initial begin
     #10 $finish;
 endmodule
 
-
-
+```
     
 ## Truth Table
  
